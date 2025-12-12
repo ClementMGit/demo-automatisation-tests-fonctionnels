@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{layout :: layout(~{::div})}">
+<body>
+<div th:fragment="content">
+    <h2 class="text-primary mb-4">Créer une tâche</h2>
+
+    <form th:action="@{/tasks}" th:object="${task}" method="post" class="card p-4 shadow-sm bg-white rounded card-form">
+        <div class="mb-3">
+            <label for="title" class="form-label">Titre *</label>
+            <input type="text" class="form-control" id="title" th:field="*{title}" placeholder="Ex: Faire le ménage">
+            <span th:if="${errorMessage}" class="text-danger" th:text="${errorMessage}"></span>
+        </div>
+
+        <div class="mb-3">
+            <label for="description" class="form-label">Description</label>
+            <textarea class="form-control" id="description" th:field="*{description}" rows="3" placeholder="Optionnel"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label for="dueDate" class="form-label">Échéance</label>
+            <input type="date" class="form-control" id="dueDate" th:field="*{dueDate}">
+        </div>
+
+        <div class="d-flex justify-content-between mt-4">
+            <button type="submit" class="btn btn-success">Créer</button>
+            <a th:href="@{/}" class="btn btn-secondary">Annuler</a>
+        </div>
+    </form>
+</div>
+</body>
+</html>

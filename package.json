@@ -1,0 +1,29 @@
+{
+  "name": "todomanager-cypress-tests",
+  "version": "1.0.0",
+  "description": "Cypress E2E tests for TodoManager application",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "keywords": [
+    "cypress",
+    "cucumber",
+    "e2e",
+    "testing",
+    "todomanager"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^18.0.6",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "cypress": "^12.17.4",
+    "esbuild": "^0.18.20"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "node-fetch": "^3.3.2"
+  }
+}

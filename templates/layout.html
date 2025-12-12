@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+
+    <link rel="stylesheet"
+          th:href="@{/webjars/bootstrap/5.3.2/css/bootstrap.min.css}">
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body th:fragment="layout (contentFragment)" class="bg-light">
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+    <div class="container-md">
+        <a class="navbar-brand fw-bold" th:href="@{/}">📋 Task Manager</a>
+    </div>
+</nav>
+
+<div class="container-md mt-5 mb-5 p-4 bg-white rounded shadow-lg">
+    <div th:replace="${contentFragment}">
+    </div>
+</div>
+
+<script th:src="@{/webjars/bootstrap/5.3.2/js/bootstrap.bundle.min.js}"></script>
+</body>
+</html>

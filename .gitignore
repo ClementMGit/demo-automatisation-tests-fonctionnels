@@ -1,0 +1,10 @@
+node_modules/
+package-lock.json
+.env
+
+   stepDefinitions: [
+      "cypress/e2e/[filepath].js",
+      "cypress/e2e/[filepath]/*.js",
+      "cypress/e2e/step_definitions/**/*.js",
+      "cypress/support/step_definitions/**/*.js"
+    ],
